@@ -1,0 +1,163 @@
+body
+{
+    background-color: black;
+    color: white;
+}
+.main
+{
+height: 400px;
+width: 400px;
+border: 2px solid white;
+margin: auto;
+position: relative;
+}
+.face
+{
+height: 150px;
+width: 150px;
+background-color: chartreuse;
+margin: auto;
+margin-top: 30px;
+border-radius: 50% 50% 10px 10px;  
+position:absolute;
+margin-left: 120px;
+}
+.reye,.leye
+{
+    height: 30px;
+    width: 30px;
+    background-color: white;
+    border-radius: 50% ;
+}
+.eyes
+{
+     display: flex;
+     justify-content: space-evenly;
+     margin-top: 100px;
+}
+.main :hover.face {
+    animation:changeface 2s infinite ease-in-out;
+   
+        background-color: aqua;
+    
+}
+@keyframes changeface
+{
+    0%{transform:translateX(20px);}
+    25%{transform:translate(-20px);}
+    50%{transform:translate(20px);}
+    75%{transform:translate(-20px);}
+    100%{transform:translate(20px);}
+
+}
+.main:hover .leye
+{
+    
+    animation: changeeyes 1s infinite ease-in-out;
+}
+.main:hover .reye
+{
+    
+    animation: changeeyes 1s infinite ease-in-out ;
+}
+
+@keyframes changeeyes
+{
+  0%{transform: scaleY(30px);} 
+  25%{transform: scaleY(0);} 
+  50%{transform: scaleY(30px);} 
+  75%{transform: scaleY(0);} 
+  100%{transform: scaleY(30px);} 
+}
+
+
+.lhand
+{
+    height: 90px;
+    width: 60px;
+    background-color:white;
+    border-radius: 30%;
+    justify-content: space-between;
+    
+    
+}
+.rhand
+{
+    height:90px;
+    width: 60px;
+    background-color: white;
+    border-radius: 30%;
+    margin-top: px;
+    justify-content: space-between;
+}
+.mid
+{
+   height:150px;
+   width: 150px;
+   background-color:chartreuse;
+   border-radius: 10px 10px 50% 50%;
+   position: absolute;
+}
+
+.center{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top:190px;
+   margin-left: px;
+
+}
+.center:hover
+{
+    animation: changemid 2s infinite ease-in-out;
+
+}
+@keyframes changelhand {
+    0%{transform:rotate(45deg);
+    transform-origin: top center;}
+    25%{transform:rotate(0deg);
+    transform-origin: top center;}
+    50%{transform:rotate(45deg);
+    transform-origin: top center;}
+    75%{transform:rotate (0deg);
+    transform-origin: top center;}
+    100%{transform:rotate(45deg);
+    transform-origin: top center;}
+}
+@keyframes changerhand {
+    0%{transform:rotate(45deg);
+    transform-origin: top center;}
+    25%{transform:rotate(0deg);
+    transform-origin: top center;}
+    50%{transform:rotate(45deg);
+    transform-origin: top center;}
+    75%{transform:rotate (0deg);
+    transform-origin: top center;}
+    100%{transform:rotate(45deg);
+    transform-origin: top center;
+}
+}
+
+@keyframes changemid {
+    0%{transform:rotate(180deg);}
+    25%{transform:rotate(-180deg);}
+    50%{transform:rotate(180deg);}
+    75%{transform:rotate (-180deg);}
+    100%{transform:rotate(180deg);}
+}
+.lleg{
+    height: 60px;
+    width: 20px;
+    background-color: chartreuse;
+    border-radius: 20%;
+    margin-top: 50px; 
+    margin-left: 160px;  
+}
+.rleg{
+    height: 60px;
+    width: 20px;
+    background-color: chartreuse;
+    border-radius: 20%;
+    margin-top: -60px;
+    margin-left: 220px;
+}
+
